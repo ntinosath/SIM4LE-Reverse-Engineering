@@ -1,0 +1,17 @@
+*.bin
+*.BIN
+*.hex
+*.rom
+*.s19
+*.ori
+*.ols
+*.a2l
+*.zip
+*.log
+*.mf4
+*.mdf
+*.asc
+logs/
+private/
+.env
+.DS_Store
